@@ -15,7 +15,8 @@ const About = () => {
                         title="Mes projets"
                         description="Découvrez mes réalisations et les projets développés au fil de mon apprentissage."
                         imageUrl={projectsImage}
-                        to="/projets" />
+                        to="/projets"
+                        priority />
                     <Card 
                         title="Mon parcours"
                         description="Découvrez mon expérience professionnelle et les étapes de ma reconversion."

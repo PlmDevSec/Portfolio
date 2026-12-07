@@ -1,0 +1,215 @@
+.veille-page {
+    width: min(100% - 40px, 900px);
+    margin: 0 auto;
+    padding: 64px 0 80px;
+}
+
+.veille-heading {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.veille-eyebrow {
+    margin: 0 0 10px;
+    color: #58bfff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.veille-heading h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.veille-panel {
+    overflow: hidden;
+    border: 1px solid rgba(88, 191, 255, 0.28);
+    border-radius: 16px;
+    background: rgba(8, 17, 31, 0.92);
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.24), 0 0 30px rgba(22, 119, 200, 0.08);
+}
+
+.veille-panel-top,
+.veille-panel-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 22px;
+    color: #7f96ad;
+    font-family: monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+}
+
+.veille-panel-top {
+    border-bottom: 1px solid rgba(88, 191, 255, 0.14);
+}
+
+.veille-window-dots {
+    display: flex;
+    gap: 6px;
+}
+
+.veille-window-dots i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #35516b;
+}
+
+.veille-module-name {
+    margin-right: auto;
+}
+
+.veille-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #8ddbb9;
+}
+
+.veille-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #51d49b;
+    box-shadow: 0 0 10px rgba(81, 212, 155, 0.7);
+}
+
+.veille-panel-content {
+    display: flex;
+    min-height: 390px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 36px 24px;
+    text-align: center;
+}
+
+.veille-signal {
+    display: grid;
+    position: relative;
+    width: 104px;
+    height: 104px;
+    margin-bottom: 24px;
+    place-items: center;
+}
+
+.veille-signal-ring {
+    position: absolute;
+    border: 1px solid rgba(53, 197, 245, 0.36);
+    border-radius: 50%;
+}
+
+.veille-signal-ring-outer {
+    inset: 0;
+    border-style: dashed;
+    animation: veille-rotate 24s linear infinite;
+}
+
+.veille-signal-ring-inner {
+    inset: 13px;
+    border-color: rgba(53, 197, 245, 0.6);
+    box-shadow: inset 0 0 20px rgba(53, 197, 245, 0.08), 0 0 20px rgba(53, 197, 245, 0.08);
+}
+
+.veille-signal-core {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #58d5ff;
+    box-shadow: 0 0 12px #58d5ff, 0 0 32px rgba(88, 213, 255, 0.7);
+}
+
+.veille-console-label {
+    margin: 0 0 10px;
+    color: #58bfff;
+    font-family: monospace;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+}
+
+.veille-panel-content h2 {
+    margin: 0;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+.veille-message {
+    max-width: 550px;
+    margin: 14px 0 24px;
+    color: #c1ccdc;
+    line-height: 1.75;
+}
+
+.veille-loading {
+    display: flex;
+    gap: 5px;
+    height: 18px;
+    align-items: center;
+}
+
+.veille-loading span {
+    width: 4px;
+    height: 8px;
+    border-radius: 2px;
+    background: #35c5f5;
+    opacity: 0.35;
+    animation: veille-pulse 1.2s ease-in-out infinite;
+}
+
+.veille-loading span:nth-child(3n + 2) {
+    animation-delay: 0.15s;
+}
+
+.veille-loading span:nth-child(3n) {
+    animation-delay: 0.3s;
+}
+
+.veille-panel-footer {
+    border-top: 1px solid rgba(88, 191, 255, 0.14);
+    font-size: 0.68rem;
+}
+
+@keyframes veille-rotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes veille-pulse {
+    50% {
+        height: 16px;
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .veille-signal-ring-outer,
+    .veille-loading span {
+        animation: none;
+    }
+
+    .veille-loading span {
+        opacity: 0.7;
+    }
+}
+
+@media (max-width: 600px) {
+    .veille-page {
+        padding-top: 44px;
+    }
+
+    .veille-panel-top,
+    .veille-panel-footer {
+        padding: 14px 16px;
+        font-size: 0.62rem;
+    }
+
+    .veille-panel-content {
+        min-height: 350px;
+        padding: 30px 20px;
+    }
+}

@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import { Outlet } from 'react-router'
 import Header from '../header/Header.jsx'
 import Footer from '../footer/Footer.jsx'
@@ -9,7 +10,9 @@ const Layout = () => {
             <Header />
 
             <main>
-                <Outlet />
+                <Suspense fallback={<div className="route-loading" role="status">Chargement de la page…</div>}>
+                    <Outlet />
+                </Suspense>
             </main>
             
             <Footer />

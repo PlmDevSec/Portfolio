@@ -1,15 +1,16 @@
+import { lazy } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router'
 
 import Network from '../components/networkBackground/NetworkBackground.jsx'
 import Layout from '../components/layout/Layout.jsx'
-
-import Home from '../pages/home/Home.jsx'
 import About from '../pages/about/About.jsx'
-import Contact from '../pages/contact/Contact.jsx'
-import Projects from '../pages/projects/Projects.jsx'
-import Parcours from '../pages/parcours/Parcours.jsx'
-import Formations from '../pages/formations/Formations.jsx'
-import Veille from '../pages/veille/Veille.jsx'
+
+const Home = lazy(() => import('../pages/home/Home.jsx'))
+const Contact = lazy(() => import('../pages/contact/Contact.jsx'))
+const Projects = lazy(() => import('../pages/projects/Projects.jsx'))
+const Parcours = lazy(() => import('../pages/parcours/Parcours.jsx'))
+const Formations = lazy(() => import('../pages/formations/Formations.jsx'))
+const Veille = lazy(() => import('../pages/veille/Veille.jsx'))
 
 
 const Router = () => {
