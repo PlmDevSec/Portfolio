@@ -80,29 +80,27 @@ a {
 
 @media (max-width: 760px) {
     .site-header {
-        flex-wrap: wrap;
-        gap: 8px 16px;
-        padding: 8px 16px 10px;
+        flex-wrap: nowrap;
+        gap: 8px;
+        padding: 8px clamp(10px, 4vw, 16px);
     }
 
     .site-header .logo {
-        width: 44px;
-        height: 44px;
+        width: clamp(36px, 11vw, 44px);
+        height: clamp(36px, 11vw, 44px);
     }
 
     .site-header nav {
-        flex: 1 1 100%;
-        justify-content: flex-start;
+        flex: 0 1 auto;
+        justify-content: flex-end;
         flex-wrap: nowrap;
-        gap: 2px;
-        margin-left: 0;
-        overflow-x: auto;
-        scrollbar-color: rgba(56, 165, 255, 0.55) rgba(255, 255, 255, 0.05);
-        scrollbar-width: thin;
+        gap: 0;
+        margin-left: auto;
+        overflow: visible;
     }
 
     .site-header .nav-link {
-        padding: 8px 10px;
-        font-size: 13px;
+        padding: 8px clamp(4px, 1.5vw, 10px);
+        font-size: clamp(10px, 2vw, 13px);
     }
 }

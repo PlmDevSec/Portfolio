@@ -208,8 +208,25 @@
         font-size: 0.62rem;
     }
 
+    .veille-panel-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
     .veille-panel-content {
         min-height: 350px;
         padding: 30px 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    .veille-panel-top {
+        flex-wrap: wrap;
+    }
+
+    .veille-status {
+        flex: 1 0 100%;
+        margin-left: 26px;
     }
 }
