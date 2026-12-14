@@ -62,14 +62,14 @@ const Contact = () => {
                         <p>Retrouvez-moi en ligne.</p>
                     </div>
                     <div className="social-links">
-                        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+                        <a href="https://www.linkedin.com/in/mathieu-plumecocq/" target="_blank" rel="noreferrer">
                             <BriefcaseBusiness aria-hidden="true" />
                             <span>
                                 <strong>LinkedIn</strong>
                                 <small>Réseau professionnel</small>
                             </span>
                         </a>
-                        <a href="https://github.com/" target="_blank" rel="noreferrer">
+                        <a href="https://github.com/PlmDevSec" target="_blank" rel="noreferrer">
                             <CodeXml aria-hidden="true" />
                             <span>
                                 <strong>GitHub</strong>
